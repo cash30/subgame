@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://do7e720ho8iev"]
+
+[ext_resource type="Script" uid="uid://dnykktum8p4x6" path="res://Scripts/ping/ping.gd" id="1_kovj8"]
+[ext_resource type="Texture2D" uid="uid://30bq74c4ctyu" path="res://Assets/art/New Piskel.png" id="2_io7ts"]
+
+[node name="ping" type="Area2D"]
+script = ExtResource("1_kovj8")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(0, -32)
+polygon = PackedVector2Array(112, 32, -104, 32, -104, 56, -96, 72, -88, 80, -80, 88, -72, 96, -64, 104, -48, 112, -24, 120, 32, 120, 56, 112, 72, 104, 80, 96, 88, 88, 96, 80, 104, 72, 112, 56)
+
+[node name="NewPiskel" type="Sprite2D" parent="."]
+position = Vector2(0, -32)
+texture = ExtResource("2_io7ts")
